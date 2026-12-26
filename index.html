@@ -6,7 +6,7 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="referrer" content="no-referrer">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
-<meta name="theme-color" content="#14213d">
+<meta name="theme-color" content="#f26100">
 <meta name="apple-mobile-web-app-title" content="Untis Pro">
 <title>Untis Pro</title>
 <link rel="manifest" href="manifest.webmanifest">
@@ -38,6 +38,17 @@
     <button id="doneButton" type="button" class="plain">Ist verbunden</button>
   </section>
   <p id="status" role="status"></p>
+  <section id="plan" hidden>
+    <nav class="weeks" aria-label="Woche">
+      <button id="before" type="button" aria-label="Woche zurück">‹</button>
+      <h2 id="week"></h2>
+      <button id="today" type="button" hidden>Heute</button>
+      <button id="after" type="button" aria-label="Woche vor">›</button>
+    </nav>
+    <p id="noPlan">Der Stundenplan kommt mit der nächsten Nachricht von deinem Mac.</p>
+    <div id="grid" hidden></div>
+    <p id="stand" hidden></p>
+  </section>
   <section id="history" hidden>
     <h2>Nachrichten</h2>
     <p id="empty">Noch keine Nachrichten.</p>
@@ -45,9 +56,19 @@
     <button id="reconnectButton" type="button" class="plain">Neu mit dem Mac verbinden</button>
   </section>
 </main>
+<nav id="tabs" aria-label="Bereiche" hidden>
+  <button type="button" data-tab="plan">Stundenplan</button>
+  <button type="button" data-tab="history">Nachrichten</button>
+</nav>
+<dialog id="lesson" aria-labelledby="lessonTitle">
+  <h2 id="lessonTitle"></h2>
+  <dl id="details"></dl>
+  <button id="close" type="button">Schließen</button>
+</dialog>
 <footer>Privates Projekt, nicht von der Untis GmbH.</footer>
 <script src="key.js"></script>
 <script src="store.js"></script>
+<script src="plan.js"></script>
 <script src="app.js"></script>
 </body>
 </html>
