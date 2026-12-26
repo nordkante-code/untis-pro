@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="theme-color" content="#14213d">
+<meta name="apple-mobile-web-app-title" content="Untis Pro">
+<title>Untis Pro</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><img src="icon-192.png" alt="" width="44" height="44"><h1>Untis Pro</h1></header>
+<main>
+  <section id="install" hidden>
+    <h2>Auf den Home-Bildschirm legen</h2>
+    <ol>
+      <li>Öffne diese Seite auf dem iPhone in Safari.</li>
+      <li>Tippe auf Teilen (Quadrat mit Pfeil nach oben).</li>
+      <li>Wähle „Zum Home-Bildschirm“ und dann „Hinzufügen“.</li>
+      <li>Öffne „Untis Pro“ über das neue Icon.</li>
+    </ol>
+  </section>
+  <section id="enable" hidden>
+    <h2>Nachrichten einschalten</h2>
+    <p>Danach meldet sich dein Stundenplan mit eigenem Icon.</p>
+    <button id="enableButton" type="button">Nachrichten einschalten</button>
+  </section>
+  <section id="connect" hidden>
+    <h2>Mit dem Mac verbinden</h2>
+    <p>Kopiere den Verbindungscode und füge ihn auf dem Mac in das geöffnete Textfenster ein. Schick ihn niemandem.</p>
+    <button id="copyButton" type="button">Verbindungscode kopieren</button>
+    <button id="doneButton" type="button" class="plain">Ist verbunden</button>
+  </section>
+  <p id="status" role="status"></p>
+  <section id="history" hidden>
+    <h2>Nachrichten</h2>
+    <p id="empty">Noch keine Nachrichten.</p>
+    <ul id="list"></ul>
+    <button id="reconnectButton" type="button" class="plain">Neu mit dem Mac verbinden</button>
+  </section>
+</main>
+<footer>Privates Projekt, nicht von der Untis GmbH.</footer>
+<script src="key.js"></script>
+<script src="store.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
